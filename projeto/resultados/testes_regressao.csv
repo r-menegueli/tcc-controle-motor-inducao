@@ -1,0 +1,9 @@
+Teste,Resultado
+"Perda da transmissao nos dois sentidos",APROVADO
+"Perda por atrito viscoso separada",APROVADO
+"Clarke/Park, reconstrução abc e potência",APROVADO
+"SOC bruto sem saturacao silenciosa",APROVADO
+"Compilacao nao executada identificada corretamente",APROVADO
+"Balanco de forcas independente e gates aprovados",APROVADO
+"Descarga acima do limite bloqueada",APROVADO
+"Amostra nao finita bloqueada",APROVADO

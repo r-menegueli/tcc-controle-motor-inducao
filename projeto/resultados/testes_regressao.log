@@ -1,0 +1,99 @@
+                     Verificacao                          Status                                      Detalhe                            
+    _____________________________________________    _________________    _______________________________________________________________
+
+    {'Arquivos obrigatorios'                    }    {'APROVADO'     }    {0×0 char                                                     }
+    {'Matriz de indutancias positiva'           }    {'APROVADO'     }    {'D=5.616e-05'                                                }
+    {'Passo menor que 1/80 do periodo nominal'  }    {'APROVADO'     }    {'Ts=5e-05 s'                                                 }
+    {'Barramento suporta tensao nominal de fase'}    {'APROVADO'     }    {'Vmax=427.8 V, Vnom=375.6 V'                                 }
+    {'Escorregamento nominal plausivel'         }    {'APROVADO'     }    {'snom=0.0111'                                                }
+    {'SOC inicial valido'                       }    {'APROVADO'     }    {'SOC0=0.90'                                                  }
+    {'56 nomes de sinais'                       }    {'APROVADO'     }    {'n=56'                                                       }
+    {'Compilacao Simulink'                      }    {'NAO_EXECUTADO'}    {'Compilacao nao solicitada; execute verificar_projeto(true).'}
+
+     Cenario     Controle                    Teste                    Valor    Limite      OK  
+    _________    ________    _____________________________________    _____    _______    _____
+
+    {'teste'}    {'VF' }     {'dados_100_porcento_finitos'       }       1           1    true 
+    {'teste'}    {'VF' }     {'tempo_estritamente_crescente'     }       1           1    true 
+    {'teste'}    {'VF' }     {'limite_tensao_V'                  }       0      436.37    true 
+    {'teste'}    {'VF' }     {'envelope_corrente_verificacao_A'  }       0         200    true 
+    {'teste'}    {'VF' }     {'potencia_descarga_dentro_limite_W'}       0     1.2e+05    true 
+    {'teste'}    {'VF' }     {'potencia_carga_dentro_limite_W'   }       0       50000    true 
+    {'teste'}    {'VF' }     {'balanco_forcas_independente_rel'  }       0        0.05    true 
+    {'teste'}    {'VF' }     {'balanco_motor_rel_RMS'            }       0        0.15    true 
+    {'teste'}    {'VF' }     {'integracao_energia_rel'           }       0        0.02    true 
+    {'teste'}    {'VF' }     {'SOC_bruto_entre_0_e_1'            }     0.9           1    true 
+    {'teste'}    {'FOC'}     {'dados_100_porcento_finitos'       }       1           1    true 
+    {'teste'}    {'FOC'}     {'tempo_estritamente_crescente'     }       1           1    true 
+    {'teste'}    {'FOC'}     {'limite_tensao_V'                  }       0      436.37    true 
+    {'teste'}    {'FOC'}     {'envelope_corrente_verificacao_A'  }       0         200    true 
+    {'teste'}    {'FOC'}     {'potencia_descarga_dentro_limite_W'}       0     1.2e+05    true 
+    {'teste'}    {'FOC'}     {'potencia_carga_dentro_limite_W'   }       0       50000    true 
+    {'teste'}    {'FOC'}     {'balanco_forcas_independente_rel'  }       0        0.05    true 
+    {'teste'}    {'FOC'}     {'balanco_motor_rel_RMS'            }       0        0.15    true 
+    {'teste'}    {'FOC'}     {'integracao_energia_rel'           }       0        0.02    true 
+    {'teste'}    {'FOC'}     {'SOC_bruto_entre_0_e_1'            }     0.9           1    true 
+
+     Cenario     Controle                    Teste                     Valor     Limite      OK  
+    _________    ________    _____________________________________    _______    _______    _____
+
+    {'teste'}    {'VF' }     {'dados_100_porcento_finitos'       }          1          1    true 
+    {'teste'}    {'VF' }     {'tempo_estritamente_crescente'     }          1          1    true 
+    {'teste'}    {'VF' }     {'limite_tensao_V'                  }          0     436.37    true 
+    {'teste'}    {'VF' }     {'envelope_corrente_verificacao_A'  }          0        200    true 
+    {'teste'}    {'VF' }     {'potencia_descarga_dentro_limite_W'}    1.2e+05    1.2e+05    false
+    {'teste'}    {'VF' }     {'potencia_carga_dentro_limite_W'   }          0      50000    true 
+    {'teste'}    {'VF' }     {'balanco_forcas_independente_rel'  }          0       0.05    true 
+    {'teste'}    {'VF' }     {'balanco_motor_rel_RMS'            }          0       0.15    true 
+    {'teste'}    {'VF' }     {'integracao_energia_rel'           }          0       0.02    true 
+    {'teste'}    {'VF' }     {'SOC_bruto_entre_0_e_1'            }    0.89967          1    true 
+    {'teste'}    {'FOC'}     {'dados_100_porcento_finitos'       }          1          1    true 
+    {'teste'}    {'FOC'}     {'tempo_estritamente_crescente'     }          1          1    true 
+    {'teste'}    {'FOC'}     {'limite_tensao_V'                  }          0     436.37    true 
+    {'teste'}    {'FOC'}     {'envelope_corrente_verificacao_A'  }          0        200    true 
+    {'teste'}    {'FOC'}     {'potencia_descarga_dentro_limite_W'}    1.2e+05    1.2e+05    false
+    {'teste'}    {'FOC'}     {'potencia_carga_dentro_limite_W'   }          0      50000    true 
+    {'teste'}    {'FOC'}     {'balanco_forcas_independente_rel'  }          0       0.05    true 
+    {'teste'}    {'FOC'}     {'balanco_motor_rel_RMS'            }          0       0.15    true 
+    {'teste'}    {'FOC'}     {'integracao_energia_rel'           }          0       0.02    true 
+    {'teste'}    {'FOC'}     {'SOC_bruto_entre_0_e_1'            }    0.89967          1    true 
+
+     Cenario     Controle                    Teste                     Valor     Limite 
+    _________    ________    _____________________________________    _______    _______
+
+    {'teste'}    {'VF' }     {'potencia_descarga_dentro_limite_W'}    1.2e+05    1.2e+05
+    {'teste'}    {'FOC'}     {'potencia_descarga_dentro_limite_W'}    1.2e+05    1.2e+05
+
+     Cenario     Controle                    Teste                    Valor    Limite      OK  
+    _________    ________    _____________________________________    _____    _______    _____
+
+    {'teste'}    {'VF' }     {'dados_100_porcento_finitos'       }       0           1    false
+    {'teste'}    {'VF' }     {'tempo_estritamente_crescente'     }       1           1    true 
+    {'teste'}    {'FOC'}     {'dados_100_porcento_finitos'       }       1           1    true 
+    {'teste'}    {'FOC'}     {'tempo_estritamente_crescente'     }       1           1    true 
+    {'teste'}    {'FOC'}     {'limite_tensao_V'                  }       0      436.37    true 
+    {'teste'}    {'FOC'}     {'envelope_corrente_verificacao_A'  }       0         200    true 
+    {'teste'}    {'FOC'}     {'potencia_descarga_dentro_limite_W'}       0     1.2e+05    true 
+    {'teste'}    {'FOC'}     {'potencia_carga_dentro_limite_W'   }       0       50000    true 
+    {'teste'}    {'FOC'}     {'balanco_forcas_independente_rel'  }       0        0.05    true 
+    {'teste'}    {'FOC'}     {'balanco_motor_rel_RMS'            }       0        0.15    true 
+    {'teste'}    {'FOC'}     {'integracao_energia_rel'           }       0        0.02    true 
+    {'teste'}    {'FOC'}     {'SOC_bruto_entre_0_e_1'            }     0.9           1    true 
+
+     Cenario     Controle                Teste                 Valor    Limite
+    _________    ________    ______________________________    _____    ______
+
+    {'teste'}     {'VF'}     {'dados_100_porcento_finitos'}      0        1   
+
+                            Teste                              Resultado  
+    ______________________________________________________    ____________
+
+    {'Perda da transmissao nos dois sentidos'            }    {'APROVADO'}
+    {'Perda por atrito viscoso separada'                 }    {'APROVADO'}
+    {'Clarke/Park, reconstrução abc e potência'          }    {'APROVADO'}
+    {'SOC bruto sem saturacao silenciosa'                }    {'APROVADO'}
+    {'Compilacao nao executada identificada corretamente'}    {'APROVADO'}
+    {'Balanco de forcas independente e gates aprovados'  }    {'APROVADO'}
+    {'Descarga acima do limite bloqueada'                }    {'APROVADO'}
+    {'Amostra nao finita bloqueada'                      }    {'APROVADO'}
+
